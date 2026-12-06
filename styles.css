@@ -49,7 +49,9 @@ h1, h2, h3, h4{
     font-family: 'Roboto Mono', sans-serif;
     font-weight: 600;
 }
-h3{
+#work > h2,
+#skills > h2,
+#contact > h2 {
     text-align: center;
 }
 a{
@@ -222,7 +224,7 @@ ul li a{
     color: var(--color-muted);
     line-height: 1.7;
 }
-.work-cat h4 {
+.work-cat h3{
     color: var(--color-accent);
     margin: 0;
 }
@@ -402,7 +404,7 @@ footer {
 #info {
     text-align: left;
 }
-#info h5 {
+#info p{
     font-weight: 400;
     color: var(--color-muted);
 }
