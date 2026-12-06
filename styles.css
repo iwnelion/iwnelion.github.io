@@ -430,3 +430,34 @@ footer a {
 footer a:hover {
     color: var(--color-accent);
 }
+
+/* responsive */
+/* tablet - hero */
+@media (max-width: 1024px) {
+    #hero {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+        gap: 2rem;
+        padding: 2rem;
+    }
+    #hero-intro {
+        min-width: 0;
+    }
+}
+
+/* small tablet - hero */
+@media (max-width: 800px) {
+    #hero {
+        grid-template-columns: 1fr;
+    }
+    #hero-intro {
+        max-width: none;
+    }
+}
+
+/* tablet - about */
+@media (max-width: 1024px) {
+    #about {
+        gap: 2rem;
+    }
+}
+
