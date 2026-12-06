@@ -244,23 +244,58 @@ ul li a{
 #timeline {
     flex: 1;
 }
-.exp-line {
-    display: flex;
-    gap: 1rem;
-    flex-wrap: nowrap;
-    border: 1px solid var(--color-border);
-    border-radius: 20px;
-    min-height: 5rem;
-    max-width: 30rem;
-    padding: 1rem;
-    margin: 1rem;
-    align-items: center;
-    transition: border-color var(--transition-fast),
-                background-color var(--transition-fast);
+
+/* home - about timeline */
+.timeline-list {
+    position: relative;
+    padding-left: 1.5rem;
 }
-.exp-line:hover {
-    border-color: var(--color-accent);
-    background-color: var(--color-surface-hover);
+.timeline-list::before {
+    content: "";
+    position: absolute;
+    top: 0.5rem;
+    bottom: 0.5rem;
+    left: 0;
+    width: 1px;
+    background-color: var(--color-border);
+}
+.exp-line {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0 0 2rem;
+    margin: 0;
+}
+.exp-line::before {
+    content: "";
+    position: absolute;
+    top: 0.35rem;
+    left: calc(-1.5rem - 4px);
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background-color: var(--color-accent);
+}
+.exp-date {
+    color: var(--color-accent);
+    font-family: 'Roboto Mono', monospace;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    margin: 0;
+}
+.exp-content h4 {
+    color: var(--color-text);
+    font-size: 1rem;
+    text-align: left;
+    margin: 0 0 0.5rem;
+}
+.exp-content p {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+    line-height: 1.7;
+    margin: 0;
 }
 
 /* home - skills */
