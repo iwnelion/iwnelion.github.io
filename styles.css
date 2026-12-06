@@ -380,11 +380,16 @@ footer {
     flex-direction: row;
     align-items: center;
     background-color: var(--color-surface);
-    background-image: url(imgs/Curve_Line_2.svg);
+    background-image:
+    linear-gradient(
+        color-mix(in srgb, var(--color-surface) 75%, transparent),
+        color-mix(in srgb, var(--color-surface) 75%, transparent)
+    ),
+    url(imgs/Curve_Line_2.svg);
     background-position: center;
     background-size: cover;
     background-repeat: no-repeat;
-    padding: 4rem 10rem;
+    padding: 4rem 5%;
     color: var(--color-text);
     justify-content: space-between;
 }
@@ -395,7 +400,11 @@ footer {
     align-items: center;
 }
 #info {
-    text-align: center;
+    text-align: left;
+}
+#info h5 {
+    font-weight: 400;
+    color: var(--color-muted);
 }
 #footer-menu ul,
 #handles ul {
@@ -403,12 +412,9 @@ footer {
     flex-direction: row;
     justify-content: space-between;
 }
-#footer-menu ul a,
-#handles ul a {
-    text-align: right;
-}
 .footer-col:first-child {
     flex: 1;
+    align-items: flex-start;
 }
 .footer-col:last-child {
     flex: 2;
