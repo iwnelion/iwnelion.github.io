@@ -353,9 +353,13 @@ ul li a{
     justify-content: center;
     gap: 3rem;
 }
-#connect img {
-    width: 40px;
-    height: auto;
+#contact p {
+    text-align: center;
+}
+.icon-box svg {
+    width: 1.75rem;
+    height: 1.75rem;
+    flex-shrink: 0;
 }
 .icon-box {
     display: inline-flex;
